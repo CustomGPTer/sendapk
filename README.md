@@ -12,6 +12,18 @@
 
 SendAPK shares the apps installed on your phone with another phone over local Wi-Fi or a hotspot, by Bluetooth, or as a file, including split apps. It also backs apps up to files on your phone. No cloud, no account.
 
+### Sharing
+
+- **Local Wi-Fi transfer:** A temporary download page on your own network.
+- **Split apps:** Bundles the parts so they install together.
+- **Approve receivers:** Optionally approve each phone before it downloads.
+
+### Backups
+
+- **Local backups:** Keep original app files on the phone.
+- **Verify:** Check backups are intact.
+- **Import:** Install an APK or split archive saved on the phone.
+
 ## Download the SendAPK APK
 
 - **Official download:** [torusapps.com/sendapk](https://torusapps.com/sendapk/), with the app's screens, release notes and privacy X-ray.
