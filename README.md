@@ -1,9 +1,32 @@
-# SendAPK
+<p align="center"><img src="screens/sendapk-icon.svg" width="96" height="96" alt="SendAPK icon"></p>
 
-SendAPK for Android.
+<h1 align="center">SendAPK</h1>
 
-**Download and details:** https://torusapps.com/sendapk/
+<p align="center"><b>Share installed apps phone to phone, privately.</b><br>A free Android app. No adverts, no tracking.</p>
 
-This repository holds the release files. The source code is private.
+<p align="center"><a href="https://torusapps.com/sendapk/"><b>Download SendAPK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/sendapk/privacy/">Privacy policy</a></p>
 
-Developed by Jonathan Jackson.
+<p align="center"><img src="screens/sendapk-1.webp" width="220" alt="SendAPK screen 1"> <img src="screens/sendapk-2.webp" width="220" alt="SendAPK screen 2"> <img src="screens/sendapk-3.webp" width="220" alt="SendAPK screen 3"></p>
+
+## About SendAPK
+
+SendAPK shares the apps installed on your phone with another phone over local Wi-Fi or a hotspot, by Bluetooth, or as a file, including split apps. It also backs apps up to files on your phone. No cloud, no account.
+
+## Download the SendAPK APK
+
+- **Official download:** [torusapps.com/sendapk](https://torusapps.com/sendapk/), with the app's screens, release notes and privacy X-ray.
+- **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/sendapk/releases).
+- **Needs:** Android 10 or later. **Works on:** phones, tablets, foldables.
+- **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
+
+## Privacy
+
+| Adverts | Trackers | Internet access |
+| :---: | :---: | :---: |
+| None | None | Yes |
+
+Full details: [privacy policy](https://torusapps.com/sendapk/privacy/) and [terms of use](https://torusapps.com/sendapk/terms/).
+
+---
+
+SendAPK is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
