@@ -1,6 +1,7 @@
-SendAPK 1.0.8, the first release on TorusApps.com.
+SendAPK 1.0.9
 
-- About now has Website, Privacy policy and Email, alongside More apps and Check for updates.
-- A smoother start on Android 12 and later, with no blank flash.
+New
+- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- SendAPK follows your phone's language, or pick one in Settings > Language.
 
-Details and downloads: https://torusapps.com/sendapk/
+Nothing else has changed. Install over your current SendAPK to keep everything.
