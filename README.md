@@ -23,6 +23,7 @@ SendAPK shares the apps installed on your phone with another phone over local Wi
 - **Local backups:** Keep original app files on the phone.
 - **Verify:** Check backups are intact.
 - **Import:** Install an APK or split archive saved on the phone.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Language.
 
 ## Download the SendAPK APK
 
